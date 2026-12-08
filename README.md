@@ -2,7 +2,23 @@
 
 把授权网页、PDF、Word、Excel 和 PowerPoint 转成带出处的 Markdown。PDF 保留页码，Excel 保留工作表和单元格位置。你可以把 Markdown 留在本地，也可以让 Agent 写入 Multica Docs，方便其他人检索并引用。
 
-## 安装与首次使用
+## 在 Multica 中从 URL 导入
+
+打开「从 URL 导入」，把下面的 skills.sh 地址粘贴到 **Skill URL**，点击「导入」，再将 Skill 绑定给 Agent。
+
+```text
+https://skills.sh/kinpoe-ray/firecrawl-local-docs/firecrawl-local-docs
+```
+
+也可以粘贴 GitHub 子目录地址：
+
+```text
+https://github.com/kinpoe-ray/firecrawl-local-docs/tree/main/skills/firecrawl-local-docs
+```
+
+如果看到 `SKILL.md not found at the root`，说明导入器查找的是仓库根目录。本仓库的入口位于 `skills/firecrawl-local-docs/`，复制上面任一完整地址即可。
+
+## 在本地终端安装
 
 ```sh
 npx skills add kinpoe-ray/firecrawl-local-docs --skill firecrawl-local-docs
@@ -23,7 +39,7 @@ Agent 会在实际执行任务的机器上检查依赖，展示可用格式和�
 
 ## 在 Multica 中使用
 
-从 [Skill 目录](https://github.com/kinpoe-ray/firecrawl-local-docs/tree/main/skills/firecrawl-local-docs) 导入，绑定给负责资料的 Agent。向它提供授权附件或链接，并指定稳定的来源标识，例如「把这份政策写入 Docs，来源标识用 `exchange-policy`」。同一标识的政策修订后，Agent 可以更新原 Doc。写入使用当前工作区的实际权限。
+向已绑定 Skill 的资料 Agent 提供授权附件或链接，并指定稳定的来源标识，例如「把这份政策写入 Docs，来源标识用 `exchange-policy`」。同一标识的政策修订后，Agent 可以更新原 Doc。写入使用当前工作区的实际权限。
 
 ## 用仓库样例验证
 
